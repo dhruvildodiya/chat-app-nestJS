@@ -1,0 +1,9 @@
+import LoginForm from "@/components/LoginForm";
+
+export default function RegisterPage() {
+  return (
+    <div className="flex min-h-screen items-center justify-center p-4 relative overflow-hidden z-10 w-full">
+      <LoginForm />
+    </div>
+  );
+}
